@@ -1,0 +1,1 @@
+{"version":3,"file":"nest-supabase.module.js","sourceRoot":"","sources":["../src/nest-supabase.module.ts"],"names":[],"mappings":";;;;;;;;;AAAA,2CAAwC;AACxC,mEAA8D;AAC9D,uFAA4E;AAMrE,IAAM,kBAAkB,GAAxB,MAAM,kBAAmB,SAAQ,yDAAuB;CAAG,CAAA;AAArD,gDAAkB;6BAAlB,kBAAkB;IAJ9B,IAAA,eAAM,EAAC;QACN,SAAS,EAAE,CAAC,2CAAmB,CAAC;QAChC,OAAO,EAAE,CAAC,2CAAmB,CAAC;KAC/B,CAAC;GACW,kBAAkB,CAAmC"}

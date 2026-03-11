@@ -1,0 +1,1 @@
+{"version":3,"file":"nest-supabase.module-definition.d.ts","sourceRoot":"","sources":["../src/nest-supabase.module-definition.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,yBAAyB,EAAE,MAAM,mCAAmC,CAAC;AAEnF,eAAO,MACL,uBAAuB;eAMC,OAAO;IAL/B,oBAAoB,mBACpB,YAAY;eAIY,OAAO;IAH/B,kBAAkB;eAGM,OAAO;EAOvB,CAAC"}

@@ -1,0 +1,14 @@
+# Source (consumers use dist/)
+src/
+*.ts
+!*.d.ts
+
+# Config
+tsconfig*.json
+.git/
+.gitignore
+.npmignore
+
+# Tests / tooling
+*.spec.ts
+node_modules/
